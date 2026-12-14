@@ -27,7 +27,7 @@
   "devDependencies": {
     "eslint": "10.16.0",
     "typescript": "5.9.3",
-    "vue-tsc": "3.4.0"
+    "vue-tsc": "3.4.1"
   },
   "devEngines": {
     "runtime": {
@@ -37,9 +37,9 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.29.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.29.0"
 }
